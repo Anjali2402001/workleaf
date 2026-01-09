@@ -1,0 +1,64 @@
+.admin-container {
+  width: 100%;
+  min-height: 100vh;
+  background: #eef2ff;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.admin-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: #2c3e50;
+}
+
+.cards-container {
+  display: flex;
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+.card {
+  background: white;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  width: 200px;
+}
+
+.card h3 {
+  font-size: 18px;
+  color: #34495e;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 24px;
+  font-weight: 600;
+  color: #1a73e8;
+}
+
+.admin-actions {
+  display: flex;
+  gap: 20px;
+}
+
+.admin-actions button {
+  background: #1a73e8;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.admin-actions button:hover {
+  background: #0c59c8;
+}

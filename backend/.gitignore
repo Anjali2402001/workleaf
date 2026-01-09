@@ -1,0 +1,7 @@
+.idea/
+*.iml
+/target/
+*.log
+*.db
+*.trace.db
+node_modules/
